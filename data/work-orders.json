@@ -1,0 +1,34 @@
+[
+  {
+    "id": "a1f2c3d4-1111-4aaa-8bbb-ccccdddd0001",
+    "title": "Replace HVAC filter — Building A",
+    "description": "Quarterly filter swap on the rooftop unit. Bring ladder and spare MERV-13 filters from stock room.",
+    "priority": "Medium",
+    "status": "Open",
+    "updatedAt": "2026-07-08T19:06:09.124Z"
+  },
+  {
+    "id": "a1f2c3d4-1111-4aaa-8bbb-ccccdddd0002",
+    "title": "Elevator inspection follow-up",
+    "description": "Inspector flagged worn door rollers on car 2. Order parts and schedule after-hours window.",
+    "priority": "High",
+    "status": "In Progress",
+    "updatedAt": "2026-07-08T14:51:09.124Z"
+  },
+  {
+    "id": "a1f2c3d4-1111-4aaa-8bbb-ccccdddd0003",
+    "title": "Lobby lighting retrofit",
+    "description": "Swap remaining halogen fixtures to LED. Work completed and signed off.",
+    "priority": "Low",
+    "status": "Done",
+    "updatedAt": "2026-07-07T13:51:09.124Z"
+  },
+  {
+    "id": "a1f2c3d4-1111-4aaa-8bbb-ccccdddd0004",
+    "title": "Parking gate sensor calibration",
+    "description": "Entry gate intermittently fails to detect vehicles. Check loop detector and clean housing.",
+    "priority": "Medium",
+    "status": "Open",
+    "updatedAt": "2026-07-08T17:51:09.124Z"
+  }
+]
